@@ -2,6 +2,8 @@
 
 biasly is an AI-powered news analysis website. It collects real news articles, estimates each one's sentiment and political framing with AI, and shows readers the result next to the story. It has an English and a French edition.
 
+![biasly's English home page: news cards with left, center, and right framing bars, sentiment, and confidence](docs/screenshots/home.jpg)
+
 > Framing labels and percentages are AI estimates based on the article text. They are not objective facts.
 
 ## Features

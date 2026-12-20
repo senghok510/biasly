@@ -19,14 +19,14 @@ biasly is an AI-powered news analysis website. It collects real news articles, e
 
 | Area | Tools |
 | --- | --- |
-| Framework | Next.js 16 (App Router), React 19, TypeScript |
-| Styling | Tailwind CSS 4 |
-| Authentication | Clerk |
-| Database | Supabase (Postgres) with pgvector |
-| Scraping and parsing | Firecrawl, Cheerio |
-| AI | Vercel AI SDK with OpenAI (`gpt-6.1-terra` for analysis, `text-embedding-3-small` for embeddings) |
-| Validation | Zod |
-| Analytics and monitoring | PostHog, OpenTelemetry |
+| Framework | <img src="docs/logos/nextjs.svg" height="20" alt=""> Next.js 16 (App Router) <br> <picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/react-dark.svg"><img src="docs/logos/react.svg" height="20" alt=""></picture> React 19 <br> <img src="docs/logos/typescript.svg" height="20" alt=""> TypeScript |
+| Styling | <img src="docs/logos/tailwindcss.svg" height="20" alt=""> Tailwind CSS 4 |
+| Authentication | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/clerk-dark.svg"><img src="docs/logos/clerk.svg" height="20" alt=""></picture> Clerk |
+| Database | <img src="docs/logos/supabase.svg" height="20" alt=""> Supabase <br> <img src="docs/logos/postgresql.svg" height="20" alt=""> Postgres with pgvector |
+| Scraping and parsing | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/firecrawl-dark.svg"><img src="docs/logos/firecrawl.svg" height="20" alt=""></picture> Firecrawl <br> <img src="docs/logos/cheerio.svg" height="20" alt=""> Cheerio |
+| AI | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/vercel-dark.svg"><img src="docs/logos/vercel.svg" height="20" alt=""></picture> Vercel AI SDK <br> <picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/openai-dark.svg"><img src="docs/logos/openai.svg" height="20" alt=""></picture> OpenAI: `gpt-6.1-terra` for analysis, `text-embedding-3-small` for embeddings |
+| Validation | <img src="docs/logos/zod.svg" height="20" alt=""> Zod |
+| Analytics and monitoring | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/posthog-dark.svg"><img src="docs/logos/posthog.svg" height="20" alt=""></picture> PostHog <br> <picture><source media="(prefers-color-scheme: dark)" srcset="docs/logos/opentelemetry-dark.svg"><img src="docs/logos/opentelemetry.svg" height="20" alt=""></picture> OpenTelemetry |
 
 ## How it works
 
